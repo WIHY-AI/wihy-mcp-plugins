@@ -1,0 +1,21 @@
+name: cora-eden
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: lifestyle
+  tags:
+    - lifestyle
+    - remote
+    - health
+about:
+  title: Cora Eden
+  description: Cora Eden is your personal companion for meals and groceries, powered by WIHY Intelligence. Connect your Cora Eden account to discover recipes, find meals using ingredients you already have, manage your pantry, plan meals for the week, and create organized grocery shopping lists.
+  icon: https://app.coraeden.com/assets/cora-app-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://app.coraeden.com/mcp
+oauth:
+  - provider: cora-eden
+    secret: cora-eden.oauth
+    env: CORA_EDEN_OAUTH

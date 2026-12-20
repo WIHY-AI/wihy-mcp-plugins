@@ -1,0 +1,21 @@
+{
+  "name": "eden-cora",
+  "displayName": "Eden Cora",
+  "description": "Eden Cora is your personal health and wellness companion, powered by WIHY Intelligence. Connect your Eden Cora account to discover and plan meals, manage your pantry, organize grocery lists, schedule meals, log food and water, review nutrition summaries, and create personalized fitness programs.",
+  "version": "1.3.0",
+  "author": {
+    "name": "WIHY",
+    "email": "support@wihy.ai"
+  },
+  "homepage": "https://app.edencora.com",
+  "license": "MIT",
+  "logo": "./assets/logo.png",
+  "keywords": [
+    "health",
+    "nutrition",
+    "meals",
+    "pantry",
+    "fitness",
+    "eden"
+  ]
+}

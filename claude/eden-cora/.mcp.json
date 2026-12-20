@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "eden-cora": {
+      "type": "streamable-http",
+      "url": "https://app.edencora.com/mcp"
+    }
+  }
+}

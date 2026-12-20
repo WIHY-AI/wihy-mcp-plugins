@@ -1,0 +1,11 @@
+{
+  "name": "eden-cora",
+  "version": "1.3.0",
+  "description": "Health, fitness & everyday wellness",
+  "mcpServers": {
+    "eden-cora": {
+      "httpUrl": "https://app.edencora.com/mcp",
+      "timeout": 30000
+    }
+  }
+}

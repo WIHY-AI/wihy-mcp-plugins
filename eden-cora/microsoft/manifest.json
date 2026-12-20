@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.30/MicrosoftTeams.schema.json",
+  "version": "1.30",
+  "id": "8f3c2a10-6b41-4d8e-9a21-edenc0aa0001",
+  "developer": {
+    "name": "WIHY AI, INC",
+    "websiteUrl": "https://edencora.com",
+    "privacyUrl": "https://app.edencora.com/privacy.txt",
+    "termsOfUseUrl": "https://edencora.com/terms",
+    "contactInfo": {
+      "defaultSupport": {
+        "emailsForEmailSupport": [
+          "support@wihy.ai"
+        ]
+      }
+    }
+  },
+  "name": {
+    "short": "Eden Cora",
+    "full": "Eden Cora MCP"
+  },
+  "description": {
+    "short": "Health, fitness & everyday wellness",
+    "full": "Eden Cora is your personal health and wellness companion, powered by WIHY Intelligence. Connect your Eden Cora account to discover and plan meals, manage your pantry, organize grocery lists, schedule meals, log food and water, review nutrition summaries, and create personalized fitness programs."
+  },
+  "agentConnectors": [
+    {
+      "id": "eden-cora",
+      "displayName": "Eden Cora",
+      "description": "Eden Cora is your personal health and wellness companion, powered by WIHY Intelligence. Connect your Eden Cora account to discover and plan meals, manage your pantry, organize grocery lists, schedule meals, log food and water, review nutrition summaries, and create personalized fitness programs.",
+      "toolSource": {
+        "remoteMcpServer": {
+          "mcpServerUrl": "https://app.edencora.com/mcp",
+          "mcpToolDescription": {
+            "file": "mcptools.json"
+          },
+          "authorization": {
+            "type": "AzureKeyVault",
+            "referenceId": "REPLACE_WITH_KEYVAULT_URI"
+          }
+        }
+      }
+    }
+  ],
+  "icons": {
+    "outline": "Outline.png",
+    "color": "Color.png"
+  },
+  "accentColor": "#6C63FF"
+}

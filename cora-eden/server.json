@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.WIHY-AI/cora-eden",
+  "title": "Cora Eden",
+  "description": "Cora Eden meals, pantry, grocery lists, and weekly meal plans.",
+  "version": "1.3.0",
+  "websiteUrl": "https://app.coraeden.com/mcp.md",
+  "repository": {
+    "url": "https://github.com/WIHY-AI/wihy-mcp-plugins",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.coraeden.com/mcp"
+    }
+  ]
+}

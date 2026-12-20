@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.WIHY-AI/eden-cora",
+  "title": "Eden Cora",
+  "description": "Eden Cora meals, pantry, shopping, hydration, and workout programs.",
+  "version": "1.3.0",
+  "websiteUrl": "https://app.edencora.com/mcp.md",
+  "repository": {
+    "url": "https://github.com/WIHY-AI/wihy-mcp-plugins",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.edencora.com/mcp"
+    }
+  ]
+}

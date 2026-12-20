@@ -1,0 +1,31 @@
+{
+  "tools": [
+    {
+      "name": "wihy_list_pantry",
+      "title": "List pantry",
+      "description": "List pantry items for the signed-in account.",
+      "annotations": {
+        "readOnlyHint": true,
+        "title": "List pantry"
+      }
+    },
+    {
+      "name": "wihy_session_status",
+      "title": "Session status",
+      "description": "Confirm the signed-in WIHY account.",
+      "annotations": {
+        "readOnlyHint": true,
+        "title": "Session status"
+      }
+    },
+    {
+      "name": "wihy_import_shopping_list",
+      "title": "Create shopping list",
+      "description": "Create a shopping list for the signed-in account.",
+      "annotations": {
+        "readOnlyHint": false,
+        "title": "Create shopping list"
+      }
+    }
+  ]
+}

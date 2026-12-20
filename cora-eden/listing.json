@@ -1,0 +1,27 @@
+{
+  "displayName": "Cora Eden",
+  "shortDescription": "Meals, cooking & groceries",
+  "longDescription": "Cora Eden is your personal companion for meals and groceries, powered by WIHY Intelligence. Connect your Cora Eden account to ChatGPT to discover recipes, find meals using ingredients you already have, manage your pantry, plan meals for the week, and create organized grocery shopping lists.\n\nSave your favorite meals, schedule what you're cooking, and turn everyday food decisions into practical plans for yourself and your family. Cora helps you spend less time wondering what's for dinner and more time enjoying it.\n\nYour meals, your groceries, your everyday life - all connected through Cora Eden.",
+  "mcpUrl": "https://app.coraeden.com/mcp",
+  "documentationUrl": "https://app.coraeden.com/mcp.md",
+  "privacyPolicyUrl": "https://app.coraeden.com/privacy.txt",
+  "termsUrl": "https://coraeden.com/terms",
+  "supportUrl": "https://wihy.ai/support",
+  "supportEmail": "support@wihy.ai",
+  "website": "https://coraeden.com",
+  "oauth": {
+    "authorizationUrl": "https://auth.wihy.ai/oauth/authorize",
+    "tokenUrl": "https://auth.wihy.ai/api/auth/oauth/token",
+    "clientId": "wihy_partner_connector",
+    "scopes": [
+      "openid",
+      "profile",
+      "wihy.partner"
+    ]
+  },
+  "examplePrompts": [
+    "What can I cook with what's in my pantry?",
+    "Plan a week of dinners for my family.",
+    "Create a grocery list from my meal plan."
+  ]
+}

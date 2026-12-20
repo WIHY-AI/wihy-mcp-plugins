@@ -1,0 +1,21 @@
+name: eden-cora
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: lifestyle
+  tags:
+    - lifestyle
+    - remote
+    - health
+about:
+  title: Eden Cora
+  description: Eden Cora is your personal health and wellness companion, powered by WIHY Intelligence. Connect your Eden Cora account to discover and plan meals, manage your pantry, organize grocery lists, schedule meals, log food and water, review nutrition summaries, and create personalized fitness programs.
+  icon: https://app.edencora.com/assets/eden-app-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://app.edencora.com/mcp
+oauth:
+  - provider: eden-cora
+    secret: eden-cora.oauth
+    env: EDEN_CORA_OAUTH

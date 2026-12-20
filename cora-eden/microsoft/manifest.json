@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.30/MicrosoftTeams.schema.json",
+  "version": "1.30",
+  "id": "8f3c2a10-6b41-4d8e-9a21-c0aed0aa0002",
+  "developer": {
+    "name": "WIHY AI, INC",
+    "websiteUrl": "https://coraeden.com",
+    "privacyUrl": "https://app.coraeden.com/privacy.txt",
+    "termsOfUseUrl": "https://coraeden.com/terms",
+    "contactInfo": {
+      "defaultSupport": {
+        "emailsForEmailSupport": [
+          "support@wihy.ai"
+        ]
+      }
+    }
+  },
+  "name": {
+    "short": "Cora Eden",
+    "full": "Cora Eden MCP"
+  },
+  "description": {
+    "short": "Meals, cooking & groceries",
+    "full": "Cora Eden is your personal companion for meals and groceries, powered by WIHY Intelligence. Connect your Cora Eden account to discover recipes, find meals using ingredients you already have, manage your pantry, plan meals for the week, and create organized grocery shopping lists."
+  },
+  "agentConnectors": [
+    {
+      "id": "cora-eden",
+      "displayName": "Cora Eden",
+      "description": "Cora Eden is your personal companion for meals and groceries, powered by WIHY Intelligence. Connect your Cora Eden account to discover recipes, find meals using ingredients you already have, manage your pantry, plan meals for the week, and create organized grocery shopping lists.",
+      "toolSource": {
+        "remoteMcpServer": {
+          "mcpServerUrl": "https://app.coraeden.com/mcp",
+          "mcpToolDescription": {
+            "file": "mcptools.json"
+          },
+          "authorization": {
+            "type": "AzureKeyVault",
+            "referenceId": "REPLACE_WITH_KEYVAULT_URI"
+          }
+        }
+      }
+    }
+  ],
+  "icons": {
+    "outline": "Outline.png",
+    "color": "Color.png"
+  },
+  "accentColor": "#4CBB17"
+}

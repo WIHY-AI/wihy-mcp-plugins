@@ -1,0 +1,27 @@
+{
+  "displayName": "Eden Cora",
+  "shortDescription": "Health, fitness & everyday wellness",
+  "longDescription": "Eden Cora is your personal health and wellness companion, powered by WIHY Intelligence. Connect your Eden Cora account to ChatGPT to discover and plan meals, manage your pantry, organize grocery lists, schedule meals, log food and water, review nutrition summaries, and create personalized fitness programs.\n\nTurn everyday conversations into actionable plans saved directly to your Eden Cora account. Whether you're organizing meals, getting active, or building consistent wellness habits, Eden helps bring your daily routines together in one place.\n\nEden Cora is designed for personal wellness and education. It does not diagnose conditions, prescribe treatment, or replace professional medical advice.",
+  "mcpUrl": "https://app.edencora.com/mcp",
+  "documentationUrl": "https://app.edencora.com/mcp.md",
+  "privacyPolicyUrl": "https://app.edencora.com/privacy.txt",
+  "termsUrl": "https://edencora.com/terms",
+  "supportUrl": "https://wihy.ai/support",
+  "supportEmail": "support@wihy.ai",
+  "website": "https://edencora.com",
+  "oauth": {
+    "authorizationUrl": "https://auth.wihy.ai/oauth/authorize",
+    "tokenUrl": "https://auth.wihy.ai/api/auth/oauth/token",
+    "clientId": "wihy_partner_connector",
+    "scopes": [
+      "openid",
+      "profile",
+      "wihy.partner"
+    ]
+  },
+  "examplePrompts": [
+    "Help me plan my meals and workouts for the week.",
+    "Show me my daily nutrition and hydration summary.",
+    "Create a fitness program that fits my schedule."
+  ]
+}
