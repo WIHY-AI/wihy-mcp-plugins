@@ -14,6 +14,10 @@ Cora Eden is your personal companion for meals and groceries, powered by WIHY In
 2. Sign in with WIHY OAuth. A paid Cora Eden plan is required.
 3. Ask the assistant to list pantry items or save a meal.
 
+## Shopping services
+
+Shopping lists can return links to Instacart, Walmart, and Kroger. Those links can carry the shopping-list products to the retailer. Kroger needs a Kroger login.
+
 ## Privacy Policy
 
 Cora Eden tools access only the WIHY account the user signs in with. See https://app.coraeden.com/privacy.txt.

@@ -1,6 +1,6 @@
 {
   "name": "cora-eden",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "displayName": "Cora Eden",
   "homepage": "https://app.coraeden.com",
   "repository": "https://github.com/WIHY-AI/wihy-mcp-plugins",
@@ -10,7 +10,7 @@
   "termsOfServiceUrl": "https://coraeden.com/terms",
   "description": "Cora Eden is your personal companion for meals and groceries, powered by WIHY Intelligence. Connect your Cora Eden account to discover recipes, find meals using ingredients you already have, manage your pantry, plan meals for the week, and create organized grocery shopping lists.",
   "author": {
-    "name": "WIHY",
+    "name": "WIHY AI, INC",
     "url": "https://coraeden.com"
   },
   "license": "MIT"
