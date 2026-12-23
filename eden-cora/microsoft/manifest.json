@@ -21,13 +21,13 @@
   },
   "description": {
     "short": "Health, fitness & everyday wellness",
-    "full": "Eden Cora is your personal health and wellness companion, powered by WIHY Intelligence. Connect your Eden Cora account to discover and plan meals, manage your pantry, organize grocery lists, schedule meals, log food and water, review nutrition summaries, and create personalized fitness programs."
+    "full": "Eden Cora is your personal health and wellness companion, powered by WIHY Intelligence. Connect your Eden Cora account to discover and plan meals, manage your pantry, organize grocery lists, schedule meals, log food and water, review nutrition summaries, create personalized fitness programs, and schedule fitness classes."
   },
   "agentConnectors": [
     {
       "id": "eden-cora",
       "displayName": "Eden Cora",
-      "description": "Eden Cora is your personal health and wellness companion, powered by WIHY Intelligence. Connect your Eden Cora account to discover and plan meals, manage your pantry, organize grocery lists, schedule meals, log food and water, review nutrition summaries, and create personalized fitness programs.",
+      "description": "Eden Cora is your personal health and wellness companion, powered by WIHY Intelligence. Connect your Eden Cora account to discover and plan meals, manage your pantry, organize grocery lists, schedule meals, log food and water, review nutrition summaries, create personalized fitness programs, and schedule fitness classes.",
       "toolSource": {
         "remoteMcpServer": {
           "mcpServerUrl": "https://app.edencora.com/mcp",
